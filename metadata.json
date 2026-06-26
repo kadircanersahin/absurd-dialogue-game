@@ -1,0 +1,6 @@
+{
+  "name": "Absurd Dialogue Game",
+  "description": "A highly interactive, dark-humored absurd dialogue simulator where you converse with eccentric characters and manage your existential dread.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
